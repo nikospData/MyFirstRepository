@@ -1,1 +1,1 @@
-# MyFirstRepositroy
+# MyFirstRepository
